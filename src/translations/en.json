@@ -107,7 +107,7 @@
   "coordination.settings.departments.deleteTitle": "Delete department",
   "coordination.settings.departments.deleteMessage": "Are you sure you want to delete department {code}?",
   "coordination.settings.visibility.title": "Role-based visibility",
-  "coordination.settings.visibility.hint": "Control which departments and activity types each role or user group can see on the calendar. Visibility is enforced server-side on the calendar and search queries.",
+  "coordination.settings.visibility.hint": "Which departments and activity types each role or user group sees on the calendar.",
   "coordination.department.name": "Name",
   "coordination.department.active": "Active",
   "coordination.department.mutationLabel": "Save department {code}",
