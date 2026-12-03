@@ -116,5 +116,17 @@
   "coordination.calendar.sourceLegend": "Activity source",
   "coordination.calendar.source.TRAINING": "Training",
   "coordination.calendar.source.COORDINATION": "Coordination",
-  "coordination.calendar.source.COMMUNICATIONS": "Communications"
+  "coordination.calendar.source.COMMUNICATIONS": "Communications",
+  "coordination.gql_activity_search_perms": "Coordination | View Activity",
+  "coordination.gql_activity_create_perms": "Coordination | Add Activity",
+  "coordination.gql_activity_update_perms": "Coordination | Edit Activity",
+  "coordination.gql_activity_delete_perms": "Coordination | Delete Activity",
+  "coordination.gql_activity_manager_approve_perms": "Coordination | Approve Activity as Line Manager",
+  "coordination.gql_activity_officer_approve_perms": "Coordination | Approve Activity as Coordination Officer",
+  "coordination.gql_activity_dept_approve_perms": "Coordination | Approve Activity as Department",
+  "coordination.gql_department_search_perms": "Coordination | View Department",
+  "coordination.gql_department_manage_perms": "Coordination | Manage Department",
+  "coordination.gql_dashboard_view_perms": "Coordination | View Dashboard",
+  "coordination.gql_unified_calendar_view_perms": "Coordination | View Unified Calendar",
+  "coordination.gql_coordination_admin_perms": "Coordination | Administer Coordination"
 }
